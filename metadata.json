@@ -1,0 +1,6 @@
+{
+  "name": "Warranty Vault AI",
+  "description": "Smart Home Asset & Warranty Manager using Gemini AI to extract receipts, track warranty expiry, handle repairs, and provide troubleshooting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Safe Bounds -->
+    <!-- Background Shield glow/shadow -->
+    <path
+        android:fillColor="#15000000"
+        android:pathData="M54,22 C64,22 76,26 80,30 C80,54 70,76 54,86 C38,76 28,54 28,30 C32,26 44,22 54,22 Z" />
+
+    <!-- Core Shield -->
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M54,20 C65,20 78,24 82,28 C82,53 71,76 54,86 C37,76 26,53 26,28 C30,24 43,20 54,20 Z" />
+
+    <!-- Inner Shield Accent -->
+    <path
+        android:fillColor="#818CF8"
+        android:pathData="M54,24 C63,24 74,28 78,31 C78,51 69,72 54,81 C39,72 30,51 30,31 C34,28 45,24 54,24 Z" />
+
+    <!-- Safe Vault Lock Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,38 C60.63,38 66,43.37 66,50 C66,56.63 60.63,62 54,62 C47.37,62 42,56.63 42,50 C42,43.37 47.37,38 54,38 Z M54,44 C50.69,44 48,46.69 48,50 C48,53.31 50.69,56 54,56 C57.31,56 60,53.31 60,50 C60,46.69 57.31,44 54,44 Z" />
+
+    <!-- Checkmark inside Vault -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M51,53.5 L46,48.5 L47.5,47 L51,50.5 L60.5,41 L62,42.5 Z" />
+
+</vector>
